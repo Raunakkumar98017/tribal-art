@@ -1,0 +1,65 @@
+.contact-section {
+    background: linear-gradient(to right, #d2691e, #a0522d);
+    padding: 60px 10%;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .contact-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 1200px;
+    background: rgba(226, 132, 9, 0.85); /* Slightly darker transparent background */
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  }
+  
+  .contact-text {
+    max-width: 600px;
+    font-size: 1.2rem;
+    color: #222; /* Darker text */
+  }
+  
+  .contact-text h2 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #111; /* More contrast */
+  }
+  
+  .contact-text p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+  }
+  
+  /* CTA Button */
+  .contact-btn {
+    background: #ffcc00;
+    color: #8b4513;
+    text-decoration: none;
+    padding: 12px 25px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.3s ease, background 0.3s ease;
+  }
+  
+  .contact-btn:hover {
+    background: #ffa500;
+    transform: scale(1.05);
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .contact-container {
+      flex-direction: column;
+      text-align: center;
+    }
+    .contact-btn {
+      margin-top: 20px;
+    }
+  }
+  

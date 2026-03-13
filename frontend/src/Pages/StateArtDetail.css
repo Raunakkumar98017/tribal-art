@@ -1,0 +1,305 @@
+/* State Art Detail Page */
+.sad-page {
+  min-height: 100vh;
+  background: #F9F4ED;
+  padding-top: 76px;
+}
+
+.sad-hero {
+  position: relative;
+  min-height: 380px;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+}
+
+.sad-hero-bg {
+  position: absolute;
+  inset: 0;
+}
+
+.sad-hero-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.sad-hero-bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(26, 15, 7, 0.3) 0%,
+    rgba(26, 15, 7, 0.85) 100%
+  );
+}
+
+.sad-hero-content {
+  position: relative;
+  z-index: 1;
+  padding: 50px 6vw 50px;
+  width: 100%;
+}
+
+.sad-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: rgba(249, 244, 237, 0.75);
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  margin-bottom: 1.5rem;
+  transition: color 0.3s;
+}
+
+.sad-back-link:hover { color: #D4AF37; }
+
+.sad-hero-tag {
+  display: inline-block;
+  background: rgba(212, 175, 55, 0.15);
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  color: #D4AF37;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  padding: 5px 16px;
+  border-radius: 50px;
+  margin-bottom: 1rem;
+  display: block;
+  width: fit-content;
+}
+
+.sad-hero-content h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  font-weight: 900;
+  color: #F9F4ED;
+  margin-bottom: 0.5rem;
+  line-height: 1.15;
+}
+
+.sad-hero-content h1 span { color: #D4AF37; }
+
+.sad-hero-content .sad-subtitle {
+  color: rgba(249, 244, 237, 0.75);
+  font-size: 1.05rem;
+  letter-spacing: 0.5px;
+}
+
+/* Body */
+.sad-body {
+  padding: 70px 6vw 80px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.sad-overview {
+  display: grid;
+  grid-template-columns: 1fr 360px;
+  gap: 60px;
+  margin-bottom: 70px;
+  align-items: flex-start;
+}
+
+.sad-overview-text h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  color: #2D1A0E;
+  font-weight: 900;
+  margin-bottom: 0.8rem;
+}
+
+.sad-overview-text h2 span { color: #8B4513; }
+
+.sad-gold-line {
+  width: 55px;
+  height: 3px;
+  background: linear-gradient(90deg, #D4AF37, #C4712B);
+  margin: 1rem 0 1.4rem;
+  border-radius: 2px;
+}
+
+.sad-overview-text p {
+  color: #5A4A3A;
+  font-size: 1rem;
+  line-height: 1.9;
+  margin-bottom: 1rem;
+}
+
+/* Info card sidebar */
+.sad-info-card {
+  background: white;
+  border-radius: 18px;
+  padding: 28px 24px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.08);
+  border-top: 4px solid;
+  border-image: linear-gradient(90deg, #D4AF37, #C4712B) 1;
+  position: sticky;
+  top: 160px;
+}
+
+.sad-info-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.2rem;
+  color: #2D1A0E;
+  margin-bottom: 1.2rem;
+  font-weight: 700;
+}
+
+.sad-info-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(139, 69, 19, 0.1);
+}
+
+.sad-info-row:last-child { border-bottom: none; }
+
+.sad-info-key {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #8D7B6A;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  flex-shrink: 0;
+}
+
+.sad-info-val {
+  font-size: 0.88rem;
+  color: #2D1A0E;
+  font-weight: 600;
+  text-align: right;
+}
+
+/* Gallery */
+.sad-gallery-section {
+  margin-bottom: 60px;
+}
+
+.sad-gallery-section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  color: #2D1A0E;
+  font-weight: 900;
+  margin-bottom: 0.5rem;
+}
+
+.sad-gallery-section h2 span { color: #8B4513; }
+
+.sad-gallery-divider {
+  width: 55px;
+  height: 3px;
+  background: linear-gradient(90deg, #D4AF37, #C4712B);
+  margin: 1rem 0 2.5rem;
+  border-radius: 2px;
+}
+
+.sad-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.sad-gallery-item {
+  border-radius: 16px;
+  overflow: hidden;
+  aspect-ratio: 3/4;
+  position: relative;
+  cursor: pointer;
+  box-shadow: 0 8px 28px rgba(0,0,0,0.1);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.sad-gallery-item:hover { transform: translateY(-8px); box-shadow: 0 20px 55px rgba(0,0,0,0.18); }
+.sad-gallery-item img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s; }
+.sad-gallery-item:hover img { transform: scale(1.08); }
+
+.sad-gallery-caption {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  background: linear-gradient(to top, rgba(26,15,7,0.85), transparent);
+  padding: 20px 16px 14px;
+  opacity: 0;
+  transition: opacity 0.4s;
+}
+
+.sad-gallery-item:hover .sad-gallery-caption { opacity: 1; }
+
+.sad-gallery-caption span {
+  font-size: 0.7rem;
+  color: #D4AF37;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.sad-gallery-caption p {
+  color: #F9F4ED;
+  font-family: 'Playfair Display', serif;
+  font-size: 1rem;
+  margin-top: 3px;
+}
+
+/* Techniques */
+.sad-techniques {
+  margin-bottom: 60px;
+}
+
+.sad-techniques h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  color: #2D1A0E;
+  font-weight: 900;
+  margin-bottom: 0.5rem;
+}
+
+.sad-techniques h2 span { color: #8B4513; }
+
+.techniques-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 2rem;
+}
+
+.technique-card {
+  background: white;
+  border-radius: 16px;
+  padding: 28px 22px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+  border-left: 4px solid;
+  border-image: linear-gradient(to bottom, #D4AF37, #C4712B) 1;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.technique-card:hover { transform: translateY(-6px); box-shadow: 0 14px 40px rgba(0,0,0,0.1); }
+
+.technique-icon { font-size: 2rem; margin-bottom: 1rem; display: block; }
+
+.technique-card h4 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.05rem;
+  color: #2D1A0E;
+  margin-bottom: 0.7rem;
+  font-weight: 700;
+}
+
+.technique-card p { color: #8D7B6A; font-size: 0.88rem; line-height: 1.7; }
+
+@media (max-width: 900px) {
+  .sad-overview { grid-template-columns: 1fr; }
+  .sad-info-card { position: static; }
+  .sad-gallery-grid { grid-template-columns: repeat(2, 1fr); }
+  .techniques-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 550px) {
+  .sad-gallery-grid { grid-template-columns: 1fr; }
+  .techniques-grid { grid-template-columns: 1fr; }
+}

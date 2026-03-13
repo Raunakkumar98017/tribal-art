@@ -1,0 +1,145 @@
+/* Additional styles for Art of India page filter and Read More */
+
+/* Filter Dropdown */
+.aoi-filter-bar {
+  background: white;
+  border-bottom: 1px solid rgba(139, 69, 19, 0.1);
+  padding: 18px 6vw;
+  position: sticky;
+  top: 76px;
+  z-index: 100;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+}
+
+.aoi-filter-inner {
+  max-width: 1300px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.aoi-filter-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #2D1A0E;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  flex-shrink: 0;
+}
+
+.aoi-filter-chips {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  flex: 1;
+}
+
+.aoi-filter-chip {
+  padding: 7px 18px;
+  border-radius: 50px;
+  background: #F9F4ED;
+  border: 1.5px solid rgba(139, 69, 19, 0.2);
+  color: #5A4A3A;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  letter-spacing: 0.5px;
+  font-family: 'Inter', sans-serif;
+}
+
+.aoi-filter-chip:hover {
+  background: rgba(139, 69, 19, 0.08);
+  border-color: #8B4513;
+  color: #8B4513;
+}
+
+.aoi-filter-chip.chip-active {
+  background: linear-gradient(135deg, #8B4513, #5C2E0A);
+  color: #F9F4ED;
+  border-color: transparent;
+  box-shadow: 0 3px 12px rgba(139, 69, 19, 0.25);
+}
+
+.aoi-filter-chip.chip-coming-soon {
+  opacity: 0.5;
+  cursor: default;
+  pointer-events: none;
+}
+
+.aoi-filter-count {
+  font-size: 0.82rem;
+  color: #8D7B6A;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+/* Read More Button */
+.state-read-more-row {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 40px;
+}
+
+.read-more-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 32px;
+  background: linear-gradient(135deg, #8B4513, #5C2E0A);
+  color: #F9F4ED;
+  border: none;
+  border-radius: 50px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.35s ease;
+  text-decoration: none;
+  box-shadow: 0 6px 22px rgba(139, 69, 19, 0.3);
+}
+
+.read-more-btn:hover {
+  transform: translateY(-3px) translateX(3px);
+  box-shadow: 0 12px 35px rgba(139, 69, 19, 0.4);
+  filter: brightness(1.1);
+}
+
+.read-more-arrow {
+  transition: transform 0.3s;
+}
+
+.read-more-btn:hover .read-more-arrow {
+  transform: translateX(5px);
+}
+
+/* "Coming Soon" state banner */
+.coming-soon-banner {
+  padding: 60px 6vw;
+  text-align: center;
+  border-bottom: 1px solid rgba(139, 69, 19, 0.1);
+}
+
+.coming-soon-banner .cs-inner {
+  background: white;
+  border-radius: 20px;
+  padding: 50px;
+  max-width: 600px;
+  margin: 0 auto;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.06);
+  border: 2px dashed rgba(139, 69, 19, 0.2);
+}
+
+.coming-soon-banner .cs-emoji { font-size: 3rem; margin-bottom: 1rem; }
+
+.coming-soon-banner h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.6rem;
+  color: #2D1A0E;
+  margin-bottom: 0.5rem;
+}
+
+.coming-soon-banner p { color: #8D7B6A; font-size: 0.95rem; line-height: 1.7; }

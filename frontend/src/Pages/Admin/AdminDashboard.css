@@ -1,0 +1,244 @@
+.admin-page {
+  background-color: #0A0603;
+  color: #F5ECD8;
+  padding: 40px 20px;
+  min-height: 80vh;
+  font-family: 'Inter', sans-serif;
+}
+
+.admin-container {
+  display: flex;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 30px;
+  background: #1A120A;
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+  border: 1px solid rgba(212, 175, 55, 0.1);
+  overflow: hidden;
+  min-height: 600px;
+}
+
+/* Sidebar */
+.admin-sidebar {
+  width: 250px;
+  background: #110B07;
+  padding: 30px 0;
+  border-right: 1px solid rgba(212, 175, 55, 0.1);
+}
+
+.admin-sidebar h2 {
+  color: #D4AF37;
+  font-family: 'Cinzel', serif;
+  font-size: 1.5rem;
+  padding: 0 20px;
+  margin-bottom: 30px;
+}
+
+.admin-sidebar nav {
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-sidebar button {
+  background: transparent;
+  border: none;
+  color: #C0B0A0;
+  text-align: left;
+  padding: 15px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-left: 3px solid transparent;
+}
+
+.admin-sidebar button:hover {
+  background: rgba(255, 255, 255, 0.05);
+  color: #F5ECD8;
+}
+
+.admin-sidebar button.active {
+  background: rgba(212, 175, 55, 0.1);
+  color: #D4AF37;
+  border-left: 3px solid #D4AF37;
+  font-weight: 600;
+}
+
+/* Main Content Area */
+.admin-main {
+  flex: 1;
+  padding: 30px;
+  overflow-y: auto;
+}
+
+.admin-main h2 {
+  font-family: 'Cinzel', serif;
+  color: #F5ECD8;
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+}
+
+/* Table View */
+.table-responsive {
+  overflow-x: auto;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.admin-table th {
+  text-align: left;
+  padding: 12px 15px;
+  background: #110B07;
+  color: #8C7B6D;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  border-bottom: 2px solid #33281E;
+}
+
+.admin-table td {
+  padding: 15px;
+  border-bottom: 1px solid #33281E;
+  color: #C0B0A0;
+}
+
+.bld-txt {
+  color: #F5ECD8;
+  font-weight: 500;
+}
+
+.sm-txt {
+  font-size: 0.85rem;
+  color: #8C7B6D;
+}
+
+.del-btn {
+  background: rgba(220, 53, 69, 0.1);
+  color: #ff6b6b;
+  border: 1px solid rgba(220, 53, 69, 0.3);
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.del-btn:hover {
+  background: #ff6b6b;
+  color: white;
+}
+
+/* Form View */
+.helper-text {
+  color: #8C7B6D;
+  margin-bottom: 30px;
+  margin-top: -10px;
+}
+
+.admin-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 800px;
+}
+
+.input-row {
+  display: flex;
+  gap: 20px;
+}
+
+.input-row .input-group {
+  flex: 1;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: #C0B0A0;
+  font-size: 0.9rem;
+}
+
+.tiny-help {
+  font-size: 0.75rem;
+  color: #8C7B6D;
+  margin-top: -5px;
+  margin-bottom: 8px;
+  font-style: italic;
+}
+
+.input-group input[type="text"],
+.input-group input[type="number"],
+.input-group textarea {
+  width: 100%;
+  padding: 12px;
+  background: #0A0603;
+  border: 1px solid #33281E;
+  border-radius: 6px;
+  color: #F5ECD8;
+  font-family: inherit;
+}
+
+.input-group input:focus,
+.input-group textarea:focus {
+  outline: none;
+  border-color: #D4AF37;
+}
+
+.checkbox-group {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+}
+
+.checkbox-group label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.checkbox-group input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #D4AF37;
+}
+
+.submit-btn {
+  background: #D4AF37;
+  color: #0A0603;
+  border: none;
+  padding: 15px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.3s;
+}
+
+.submit-btn:hover {
+  background: #F5ECD8;
+}
+
+@media (max-width: 768px) {
+  .admin-container {
+    flex-direction: column;
+  }
+  .admin-sidebar {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.1);
+  }
+  .admin-sidebar nav {
+    flex-direction: row;
+    justify-content: space-around;
+  }
+  .input-row {
+    flex-direction: column;
+    gap: 20px;
+  }
+}

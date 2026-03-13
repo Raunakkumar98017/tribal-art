@@ -1,0 +1,127 @@
+.newsletter-section {
+  padding: 90px 6vw;
+  background: #F5ECD8;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.newsletter-section::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #D4AF37, #C4712B, #8B4513);
+}
+
+.newsletter-inner {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.newsletter-tag {
+  display: inline-block;
+  background: rgba(139, 69, 19, 0.1);
+  border: 1px solid rgba(139, 69, 19, 0.2);
+  color: #8B4513;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  padding: 6px 18px;
+  border-radius: 50px;
+  margin-bottom: 1.2rem;
+}
+
+.newsletter-section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+  color: #2D1A0E;
+  margin-bottom: 0.5rem;
+  font-weight: 900;
+}
+
+.newsletter-section h2 span { color: #8B4513; }
+
+.newsletter-divider {
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(90deg, #D4AF37, #C4712B);
+  margin: 1rem auto;
+  border-radius: 2px;
+}
+
+.newsletter-section p {
+  color: #5A4A3A;
+  font-size: 1.05rem;
+  margin-bottom: 2rem;
+  line-height: 1.7;
+}
+
+.newsletter-form {
+  display: flex;
+  gap: 12px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.newsletter-form input {
+  flex: 1;
+  padding: 15px 22px;
+  border: 2px solid rgba(139, 69, 19, 0.2);
+  border-radius: 50px;
+  font-size: 0.95rem;
+  background: white;
+  color: #1A0F07;
+  outline: none;
+  transition: all 0.3s ease;
+  font-family: 'Inter', sans-serif;
+}
+
+.newsletter-form input:focus {
+  border-color: #8B4513;
+  box-shadow: 0 0 0 4px rgba(139, 69, 19, 0.1);
+}
+
+.newsletter-form input::placeholder {
+  color: #8D7B6A;
+}
+
+.newsletter-form button {
+  padding: 15px 30px;
+  background: linear-gradient(135deg, #8B4513, #5C2E0A);
+  color: #F9F4ED;
+  border: none;
+  border-radius: 50px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.35s ease;
+  white-space: nowrap;
+  box-shadow: 0 6px 25px rgba(139, 69, 19, 0.3);
+}
+
+.newsletter-form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 35px rgba(139, 69, 19, 0.4);
+  filter: brightness(1.1);
+}
+
+.newsletter-message {
+  margin-top: 1rem;
+  color: #8B4513;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.newsletter-note {
+  margin-top: 1.2rem;
+  color: #8D7B6A;
+  font-size: 0.82rem;
+}
+
+@media (max-width: 550px) {
+  .newsletter-form { flex-direction: column; }
+  .newsletter-form button { border-radius: 50px; }
+}
