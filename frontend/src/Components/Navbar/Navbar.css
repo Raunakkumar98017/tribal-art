@@ -165,6 +165,15 @@
   transition: all 0.3s;
 }
 
+/* Control Visibility */
+.mobile-user-controls {
+  display: none;
+}
+
+.desktop-user-controls {
+  display: flex;
+}
+
 /* Mobile Responsive */
 @media (max-width: 900px) {
   .navbar {
@@ -190,6 +199,29 @@
 
   .nav-menu li { width: 100%; text-align: center; }
   .nav-menu li a { border-radius: 0; text-align: center; }
+
+  /* Mobile User Controls Styling inside Hamburger */
+  .desktop-user-controls { display: none; }
+  .mobile-user-controls { 
+    display: flex; 
+    justify-content: center; 
+    padding: 15px 0; 
+    border-top: 1px solid rgba(212, 175, 55, 0.2);
+    margin-top: 10px;
+  }
+  .mobile-user-controls .nav-user-control {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .login-btn-mobile {
+    padding: 8px 30px;
+    border: 1.5px solid rgba(212, 175, 55, 0.6);
+    background: transparent;
+    color: #D4AF37;
+    border-radius: 50px;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+  }
 
   .nav-login-cart { gap: 10px; }
   .nav-login-cart button { padding: 7px 16px; font-size: 0.78rem; }

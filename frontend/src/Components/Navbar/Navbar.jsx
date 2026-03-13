@@ -61,22 +61,47 @@ const Navbar = () => {
             </Link>
           </li>
         ))}
+        {/* Mobile-only User Controls inside Hamburger */}
+        <li className="mobile-user-controls">
+          {user ? (
+            <div className="nav-user-control">
+              <span className="user-greeting">Hi, {user.name.split(' ')[0]}</span>
+              {user.isAdmin && (
+                <Link to="/admin" className="admin-link" onClick={() => setMenuOpen(false)}>Dashboard</Link>
+              )}
+              <button 
+                onClick={() => { logout(); setMenuOpen(false); }} 
+                className="logout-btn"
+              >
+                Logout
+              </button>
+            </div>
+          ) : (
+            <Link to="/Login" onClick={() => setMenuOpen(false)}>
+              <button className="login-btn-mobile">Login</button>
+            </Link>
+          )}
+        </li>
       </ul>
 
       <div className="nav-login-cart">
-        {user ? (
-          <div className="nav-user-control">
-            <span className="user-greeting">Hi, {user.name.split(' ')[0]}</span>
-            {user.isAdmin && (
-              <Link to="/admin" className="admin-link">Dashboard</Link>
-            )}
-            <button onClick={logout} className="logout-btn">Logout</button>
-          </div>
-        ) : (
-          <Link to="/Login">
-            <button>Login</button>
-          </Link>
-        )}
+        {/* Desktop-only User Controls */}
+        <div className="desktop-user-controls">
+          {user ? (
+            <div className="nav-user-control">
+              <span className="user-greeting">Hi, {user.name.split(' ')[0]}</span>
+              {user.isAdmin && (
+                <Link to="/admin" className="admin-link">Dashboard</Link>
+              )}
+              <button onClick={logout} className="logout-btn">Logout</button>
+            </div>
+          ) : (
+            <Link to="/Login">
+              <button>Login</button>
+            </Link>
+          )}
+        </div>
+
         <div className="cart-container">
           <Link to="/Cart">
             <img src={cart} alt="Cart" />
