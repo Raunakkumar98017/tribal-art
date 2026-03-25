@@ -37,7 +37,10 @@ export const CartProvider = ({ children }) => {
   };
 
   const updateQty = (id, curQty) => {
-    if (curQty < 1) return;
+    if (curQty < 1) {
+      removeFromCart(id);
+      return;
+    }
     setCartItems(prev => prev.map(item =>
       item._id === id ? { ...item, qty: curQty } : item
     ));
